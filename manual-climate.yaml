@@ -12,9 +12,6 @@ blueprint:
 
 
     👋 Say goodbye to A/C left running! Step into automated climate control with an auto shut-off and a motion sensor reset. 🪄💡
-    
-    
-    **If you like my blueprints, and would like to show your support or just say thank you?** [Click Here](https://www.paypal.com/donate/?hosted_button_id=WAZS3QSDTPGA8) 🙂
 
 
     <details>
@@ -47,13 +44,6 @@ blueprint:
         - Without a timer helper:
           - After a Home Assistant restart, the automation will attempt to reset, restarting the time delay from the beginning.
     </details>
-
-
-    Need help?
-    
-    FAQ: [Click Here](https://community.home-assistant.io/t/688273/2)
-    
-    Community Support Including Updates: [Click Here](https://community.home-assistant.io/t/688273/1)
 
 
     Required = *
@@ -101,9 +91,6 @@ blueprint:
 
             **Note** — When creating your timer helper, tick the `Restore` box so it will survive a Home Assistant restart.
             Do not set a duration in the timer helper itself; the time is controlled by the settings below.
-
-
-            For more information on creating a timer helper, [click here](https://community.home-assistant.io/t/688273/4).
           default: disable_timer_helper
           selector:
             select:
@@ -160,9 +147,6 @@ blueprint:
             Select a single motion sensor or binary sensor to use.
             If you need to use multiple sensors, group them together using a group helper first.
             This ensures smoother automation execution and helps prevent conflicts.
-
-
-            For more information on grouping trigger sensors, [click here](https://community.home-assistant.io/t/688273/3).
           default: []
           selector:
             entity:
@@ -252,9 +236,6 @@ blueprint:
               3 - Keeps the A/C current state
 
             If you enable an option, make sure to enter the corresponding bypass switch in the input below.
-
-
-            For more information on how to use the bypass [Click Here](https://community.home-assistant.io/t/688273/89)
           default: []
           selector:
             select:
